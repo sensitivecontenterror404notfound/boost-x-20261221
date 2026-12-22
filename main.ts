@@ -1,5 +1,6 @@
 // Boost X entry hand-in, 21 December edition (Node 22, standard library only).
 // Four quote posts from Batam: a dawn temple kart game, three AIs, one arena.
+// Edition of 21 December 2026, posted the night of 22 December WIB.
 // Copies POSTS.json from the repository root to /output and exits 0.
 // The entry itself is the four quote posts POSTS.json names; the house
 // reads their reposts, quotes and likes from X. Outside the grader,
